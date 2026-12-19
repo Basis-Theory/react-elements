@@ -1,3 +1,13 @@
+## [2.19.0] - 2026-12-19
+
+### Features
+
+- 79707a6f 2026-12-18 feat(TVM-506): upgrade vite to 6.4.6 and vitest to 4.1.12 (#797) by brian.gonzalez@basistheory.com
+
+## [2.18.1] - 2026-11-23
+
+## [2.18.1] - 2026-11-19
+
 ## [2.18.1] - 2026-11-04
 
 ### Bug Fixes

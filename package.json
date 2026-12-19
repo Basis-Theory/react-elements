@@ -1,6 +1,6 @@
 {
   "name": "@basis-theory/react-elements",
-  "version": "2.18.1",
+  "version": "2.19.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/basis-theory/react-elements.git"
@@ -58,7 +58,7 @@
     }
   ],
   "dependencies": {
-    "@basis-theory/web-elements": "2.18.1"
+    "@basis-theory/web-elements": "2.19.0"
   },
   "peerDependencies": {
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
@@ -67,7 +67,7 @@
   "devDependencies": {
     "@parcel/packager-ts": "^2.14.2",
     "@parcel/transformer-typescript-types": "^2.14.2",
-    "@size-limit/preset-small-lib": "^11.1.6",
+    "@size-limit/preset-small-lib": "^11.2.0",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
     "@types/jest": "^29.5.0",
