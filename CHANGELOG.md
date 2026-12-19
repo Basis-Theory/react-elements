@@ -1,3 +1,13 @@
+## [2.20.0] - 2026-12-19
+
+### Features
+
+- da3232a2 2026-12-19 feat(TVM-1034): restore pre-#807 API error handling in Elements (#809) by brian.gonzalez@basistheory.com
+
+### Bug Fixes
+
+- 7aaf602e 2026-12-19 fix(TVM-1034): patch Parcel and Elements tooling dependencies (#807) by armsteadj1@gmail.com
+
 ## [2.19.0] - 2026-12-19
 
 ### Features
