@@ -1,3 +1,9 @@
+## [2.20.1] - 2026-12-20
+
+### Bug Fixes
+
+- 55d9e3af 2026-12-19 fix(TVM-1204): patch uuid in the Elements client and hosted workspaces (#810) by armsteadj1@gmail.com
+
 ## [2.20.0] - 2026-12-19
 
 ### Features
