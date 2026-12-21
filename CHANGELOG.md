@@ -1,3 +1,10 @@
+## [2.20.2] - 2026-12-21
+
+### Bug Fixes
+
+- aec97848 2026-12-21 fix(TVM-207): limit text element validation re-checks to one per value (#814) by kevin@basistheory.com
+- 7cdcf9bd 2026-12-21 fix(TVM-207): stop value-ref mirrors reporting value-derived state (#812) by kevin@basistheory.com
+
 ## [2.20.1] - 2026-12-20
 
 ### Bug Fixes
