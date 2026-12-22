@@ -1,3 +1,10 @@
+## [2.20.3] - 2026-12-22
+
+### Bug Fixes
+
+- 57d4f794 2026-12-22 fix(TVM-353): match element iframe origin exactly in the focus listener (#818) by kevin@basistheory.com
+- 722e0138 2026-12-22 fix(TVM-219): require exact parent origin for hosted element messages (#817) by kevin@basistheory.com
+
 ## [2.20.2] - 2026-12-21
 
 ### Bug Fixes
