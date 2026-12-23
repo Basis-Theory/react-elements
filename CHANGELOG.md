@@ -1,3 +1,12 @@
+## [2.20.4] - 2026-12-23
+
+### Bug Fixes
+
+- 4f9d2341 2026-12-22 fix(TVM-1012): remove the build-time CSP nonce from hosted pages (#826) by kevin@basistheory.com
+- eba9f218 2026-12-22 fix(TVM-1011): pin external scripts in fixtures and the example page (#825) by kevin@basistheory.com
+- 7a9c3434 2026-12-22 fix(TVM-260): reject unsafe CSS values and lookalike font sources (#820) by kevin@basistheory.com
+- 4130e6be 2026-12-22 fix(TVM-270): scrub card numbers from hosted element logs (#819) by kevin@basistheory.com
+
 ## [2.20.3] - 2026-12-22
 
 ### Bug Fixes
